@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration | Engineering College</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <a href="#main-content" class="visually-hidden-focusable">Skip to main content</a>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Engineering College</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNavigation" aria-controls="primaryNavigation" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="primaryNavigation">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+          <li class="nav-item"><a class="nav-link" href="student-life.html">Student Life</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-primary" href="registration.html">Apply Now</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" class="container py-5">
+    <header class="pt-4">
+      <h1 class="display-5">Student Registration</h1>
+      <p class="lead">Complete the form below to start your application. Required fields are marked.</p>
+    </header>
+
+    <section class="mt-4">
+      <form id="registrationForm" novalidate>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="fullName" class="form-label">Full name</label>
+            <input id="fullName" name="fullName" class="form-control" type="text" required>
+            <div class="invalid-feedback">Please enter your full name.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="email" class="form-label">Email</label>
+            <input id="email" name="email" class="form-control" type="email" required>
+            <div class="invalid-feedback">Please enter a valid email address.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="phone" class="form-label">Phone</label>
+            <input id="phone" name="phone" class="form-control" type="tel" required>
+            <div class="invalid-feedback">Please enter a contact phone number.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="program" class="form-label">Desired program</label>
+            <select id="program" name="program" class="form-select" required>
+              <option value="">Choose a program</option>
+              <option value="computer">Computer Engineering</option>
+              <option value="mechanical">Mechanical Engineering</option>
+              <option value="electrical">Electrical Engineering</option>
+            </select>
+            <div class="invalid-feedback">Please select a program.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Study mode</label>
+            <div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="studyMode" id="modeFull" value="full" required>
+                <label class="form-check-label" for="modeFull">Full-time</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="studyMode" id="modePart" value="part">
+                <label class="form-check-label" for="modePart">Part-time</label>
+              </div>
+            </div>
+            <div class="invalid-feedback">Please choose a study mode.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="intake" class="form-label">Intended intake</label>
+            <input id="intake" name="intake" class="form-control" type="date" required>
+            <div class="invalid-feedback">Please choose an intake date.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="password" class="form-label">Password</label>
+            <input id="password" name="password" class="form-control" type="password" required>
+            <div class="invalid-feedback">Password must meet complexity requirements.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="confirmPassword" class="form-label">Confirm password</label>
+            <input id="confirmPassword" name="confirmPassword" class="form-control" type="password" required>
+            <div class="invalid-feedback">Passwords must match.</div>
+          </div>
+
+          <div class="col-12">
+            <label for="scholarship" class="form-label">Scholarship interest (optional)</label>
+            <input id="scholarship" name="scholarship" class="form-control" type="text" placeholder="e.g., merit-based, need-based">
+          </div>
+
+          <div class="col-12">
+            <div class="form-check">
+              <input id="termsAccept" class="form-check-input" type="checkbox" required>
+              <label for="termsAccept" class="form-check-label">I agree to the <a href="#">terms and privacy policy</a>.</label>
+              <div class="invalid-feedback">You must accept the terms to continue.</div>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <button id="regSubmit" type="submit" class="btn btn-primary" disabled>Submit application</button>
+          </div>
+
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-light py-4 mt-5">
+    <div class="container text-center small">&copy; 2025 Engineering College</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/forms.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
